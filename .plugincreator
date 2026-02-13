@@ -1,0 +1,17 @@
+{
+  "manifest": {
+    "name": "PP.X 1D Plotter",
+    "id": "",
+    "version": "",
+    "author": "",
+    "description": "",
+    "type": "python",
+    "category": "analysis",
+    "main": "__init__.py",
+    "dependencies": [
+      "numpy"
+    ],
+    "icon": ""
+  },
+  "dependencies": []
+}

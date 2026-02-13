@@ -1,0 +1,11 @@
+{
+  "name": "PP.X 1D Plotter",
+  "id": "ppx_1d_plotter",
+  "version": "1.0.0",
+  "author": "Acxel Orozco",
+  "description": "Plot 1D Z-Average potential plot from POST-PROC output in format gnu-compatibility",
+  "type": "python",
+  "category": "analysis",
+  "main": "__init__.py",
+  "dependencies": ["numpy"]
+}
